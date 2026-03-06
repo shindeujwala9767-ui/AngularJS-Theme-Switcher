@@ -1,0 +1,113 @@
+/* Smooth transition */
+body {
+    font-family: Arial, sans-serif;
+    transition: all 0.4s ease;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    padding: 50px;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.theme-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.theme-buttons button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.theme-buttons button:hover {
+    transform: scale(1.05);
+}
+
+/* Active button */
+.active {
+    border: 3px solid red;
+}
+
+/* Content Box */
+.content-box {
+    margin-top: 40px;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+/* ================= THEMES ================= */
+
+/* Light Theme */
+.light-theme {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.light-theme .content-box {
+    background-color: #f2f2f2;
+}
+
+/* Dark Theme */
+.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-theme .content-box {
+    background-color: #1e1e1e;
+}
+
+/* Blue Theme */
+.blue-theme {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.blue-theme .content-box {
+    background-color: #084298;
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .theme-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .theme-buttons button {
+        width: 85%;
+        font-size: 16px;
+    }
+
+    .content-box {
+        font-size: 14px;
+        padding: 15px;
+    }
+}

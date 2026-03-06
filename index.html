@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html ng-app="themeApp">
+<head>
+    <meta charset="UTF-8">
+    <title>AngularJS Theme Switcher</title>
+
+    <!-- Mobile Responsive Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- AngularJS CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body ng-controller="ThemeController" ng-class="currentTheme">
+
+    <div class="container">
+        <h1>AngularJS Theme Switcher</h1>
+
+        <div class="theme-buttons">
+            <button ng-click="setTheme('light-theme')" 
+                    ng-class="{'active': currentTheme=='light-theme'}">
+                Light Theme
+            </button>
+
+            <button ng-click="setTheme('dark-theme')" 
+                    ng-class="{'active': currentTheme=='dark-theme'}">
+                Dark Theme
+            </button>
+
+            <button ng-click="setTheme('blue-theme')" 
+                    ng-class="{'active': currentTheme=='blue-theme'}">
+                Blue Theme
+            </button>
+        </div>
+
+        <div class="content-box">
+            <h3>Theme Preview Area</h3>
+            <p>
+                This project demonstrates dynamic theme switching using AngularJS.
+                The theme changes instantly without page reload using ng-class.
+                The layout is fully responsive for laptop and mobile devices.
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
